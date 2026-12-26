@@ -2,7 +2,7 @@
 
 **Estudiante de Ingeniería Informática · Software Developer**
 
-Hola, soy Lourdes. Me interesa el desarrollo de software, la creación de aplicaciones y el aprendizaje de nuevas tecnologías. Disfruto convertir ideas en soluciones funcionales y trabajar en proyectos que me permitan seguir creciendo como desarrolladora.
+Hola, soy Lourdes. Me interesa el desarrollo de software y la creación de aplicaciones web. Me enfoco en el desarrollo backend y frontend, especialmente en el diseño de APIs, la gestión de bases de datos y la construcción de soluciones tecnológicas.
 
 ---
 
@@ -11,7 +11,7 @@ Hola, soy Lourdes. Me interesa el desarrollo de software, la creación de aplica
 - 🎓 Estudiante de Ingeniería Informática.
 - 💻 Interesada en el desarrollo backend y frontend.
 - 🚀 Desarrollando proyectos personales y académicos.
-- 🌱 Siempre aprendiendo y explorando nuevas tecnologías.
+- 🌱 Aprendiendo y explorando nuevas tecnologías.
 
 ---
 
@@ -42,8 +42,8 @@ Marketplace para coleccionistas desarrollado con arquitectura de microservicios.
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=LourdesValenzuela&show_icons=true&theme=transparent&title_color=BBA6E8&icon_color=BBA6E8&text_color=C9C3D5&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LourdesValenzuela&layout=compact&theme=transparent&title_color=BBA6E8&text_color=C9C3D5&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=LourdesValenzuela&show_icons=true&theme=tokyonight&hide_border=true&title_color=BBA6E8&icon_color=BBA6E8" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LourdesValenzuela&layout=compact&theme=tokyonight&hide_border=true&title_color=BBA6E8" height="160" />
 </p>
 
 ---
