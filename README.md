@@ -1,4 +1,4 @@
-# 💜 Lourdes Valenzuela
+# Lourdes Valenzuela
 
 **Estudiante de Ingeniería Informática · Software Developer**
 
