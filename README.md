@@ -39,23 +39,6 @@ Marketplace para coleccionistas desarrollado con arquitectura de microservicios.
 
 ---
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LourdesValenzuela&show_icons=true&theme=tokyonight&hide_border=true&title_color=BBA6E8&icon_color=BBA6E8" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LourdesValenzuela&layout=compact&theme=tokyonight&hide_border=true&title_color=BBA6E8" height="160" />
-</p>
-
----
-
-### 💌 Connect with me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/lourdes-valenzuela/">
-    <img src="https://img.shields.io/badge/LinkedIn-BBA6E8?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
 <p align="center">
   <i>Always learning, always building.</i> 💜
 </p>
