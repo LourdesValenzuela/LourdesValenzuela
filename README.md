@@ -6,7 +6,7 @@ Hola, soy Lourdes. Me interesa el desarrollo de software y la creación de aplic
 
 ---
 
-### 🌷 About me
+### About me
 
 - 🎓 Estudiante de Ingeniería Informática.
 - 💻 Interesada en el desarrollo backend y frontend.
@@ -15,7 +15,7 @@ Hola, soy Lourdes. Me interesa el desarrollo de software y la creación de aplic
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,js,ts,nodejs,express,react,html,css,tailwind,postgres,oracle,git,github,docker&theme=dark" />
@@ -23,7 +23,7 @@ Hola, soy Lourdes. Me interesa el desarrollo de software y la creación de aplic
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 **AgendaApp**
 
